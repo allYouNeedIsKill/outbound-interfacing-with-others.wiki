@@ -56,6 +56,7 @@ Take care to avoid parties or games where thoughtless revelry and carousing are 
 If you find yourself at a public event, remain rooted in your own purposes and ideals.
 
 **4. Exercise caution when mingling with others**
+
 Great is the danger; so be circumspect on entering into personal associations, even and especially light-hearted ones.
 It's hard to resist when friends or associates start speaking brashly. Caught off guard when our associates broach ignoble subjects, we are swept along by the social momentum. It is the nature of conversation that its multiple meanings, innuendoes, and personal motivations move along at such a fast clip they can instantly shift in unwholesome directions, sullying everyone involved.
 So, work on making wise sentiments instinctual and developing that power of self-defense, and choose your associations with care and monitor the thrust of your conversations in which you find yourself.
